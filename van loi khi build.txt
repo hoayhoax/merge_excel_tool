@@ -1,0 +1,5 @@
+cd đường_dẫn_folder_chứa_file_py
+
+python -m pip install pyinstaller
+
+python -m PyInstaller --onefile --windowed --name "ExcelMergeTool" excel_merge_tool.py
